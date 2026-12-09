@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Clareira Psicologia | Terapia para adultos, presencial e online</title>
+<meta name="description" content="Psicoterapia para adultos, presencial e online. Você não precisa chegar sabendo o que dizer: a primeira mensagem pode ser curta.">
+<meta name="theme-color" content="#22382C">
+<link rel="canonical" href="https://agencia-nex.github.io/clareira-psicologia/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Clareira Psicologia">
+<meta property="og:description" content="Você não precisa chegar sabendo o que dizer. Terapia para adultos, presencial e online.">
+<meta property="og:url" content="https://agencia-nex.github.io/clareira-psicologia/">
+<meta property="og:image" content="https://agencia-nex.github.io/clareira-psicologia/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -6 60 60'%3E%3Crect x='-6' y='-6' width='60' height='60' rx='14' fill='%2322382C'/%3E%3Cg fill='%238FAE8A'%3E%3Cellipse cx='24' cy='8' rx='8' ry='5.5'/%3E%3Cellipse cx='39' cy='17' rx='5.5' ry='8'/%3E%3Cellipse cx='38' cy='34' rx='7' ry='6.5'/%3E%3Cellipse cx='22' cy='40.5' rx='8' ry='5'/%3E%3Cellipse cx='8.5' cy='30' rx='5.5' ry='8'/%3E%3Cellipse cx='10.5' cy='14' rx='5.5' ry='6'/%3E%3C/g%3E%3Ccircle cx='24' cy='24' r='7' fill='%23F3D98B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..400;1,6..72,300..400&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'+(matchMedia('(prefers-reduced-motion:reduce)').matches?'':' mov')</script>
+<style>
+:root{--nevoa:#EEF1EA;--musgo:#22382C;--folha:#6E8F6B;--sol:#F3D98B;--argila:#D99A7C;--texto:#3b5044;--fx:64%;--fy:44%;--m:clamp(22px,5.4vw,84px);--sai:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--nevoa) url(img/papel.webp);color:var(--texto);font:400 18px/1.6 'Hanken Grotesk',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{display:block}a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}ul,ol{list-style:none;padding:0}
+h1,h2,.frase{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;letter-spacing:-.025em;line-height:1.04;color:var(--musgo);text-wrap:balance}
+h2{font-size:clamp(42px,5.6vw,86px)}
+:focus-visible{outline:3px solid var(--musgo);outline-offset:4px;border-radius:6px;box-shadow:0 0 0 4px var(--sol)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pula{position:absolute;left:16px;top:-80px;z-index:99;background:var(--sol);color:var(--musgo);padding:12px 18px;border-radius:99px}.pula:focus{top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:14px 30px;border-radius:30px 34px 28px 36px/34px 28px 36px 30px;background:var(--musgo);color:var(--nevoa);font-weight:500;font-size:18px;line-height:1.2;text-decoration:none;transition:border-radius .6s var(--sai),background-color .3s,transform .4s var(--sai)}
+.btn:hover{border-radius:38px 24px 40px 24px/24px 40px 26px 38px;transform:translateY(-2px)}.btn:active{transform:none}
+.btn.luz{background:var(--sol);color:var(--musgo)}.btn.luz:hover{background:#f9e5a6}
+.liga{display:inline-block;padding:11px 0;text-underline-offset:6px;text-decoration-thickness:1px}.liga:hover{text-decoration-thickness:2px}
+
+/* cabeçalho */
+.cab{position:absolute;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:22px var(--m);color:var(--nevoa)}
+.logo{display:inline-flex;align-items:center;gap:11px;min-height:48px;text-decoration:none;font:italic 400 29px/1 Newsreader,serif;letter-spacing:-.03em}
+.logo svg{width:38px;height:38px}.logo svg g{transform-origin:24px 24px;transition:transform .9s var(--sai)}.logo:hover svg g{transform:scale(1.12) rotate(24deg)}
+.abre{display:none}
+
+/* capítulos */
+.cap{position:fixed;right:26px;top:50%;transform:translateY(-50%);z-index:15;color:var(--musgo);transition:color .5s}
+.cap a{display:flex;align-items:center;justify-content:flex-end;gap:12px;min-height:34px;padding:0 4px;font-size:14px;font-weight:500;text-decoration:none}
+.cap span{opacity:0;transform:translateX(8px);transition:.35s var(--sai);pointer-events:none;padding:2px 10px;border-radius:20px;background:var(--nevoa);color:var(--musgo)}
+.cap i{width:9px;height:9px;border:1.5px solid;border-radius:0 70% 0 70%;transition:transform .5s var(--sai),background-color .3s}
+.cap a:hover span,.cap a:focus-visible span{opacity:1;transform:none}
+.cap [aria-current] i{background:currentColor;transform:scale(1.7) rotate(45deg)}
+.cap.claro{color:var(--nevoa)}
+
+/* palco pintado */
+.palco{position:relative;overflow:hidden;background:#dfe7d9;isolation:isolate}
+.tela{position:absolute;inset:0;overflow:hidden;z-index:-1;--t:max(124svh,78vw)}
+.tela>*{position:absolute}
+.ceu{left:var(--fx);top:50%;width:max(132vw,160svh);height:auto;aspect-ratio:3/2;transform:translate(-50%,-50%);max-width:none}
+.arv{left:var(--fx);top:50%;width:0;height:0}
+.arv img{position:absolute;width:var(--t);height:var(--t);max-width:none;top:calc(var(--t)*-.5)}
+.arv .e{right:calc(var(--t)*var(--j));transform-origin:100% 46%}.arv .d{left:calc(var(--t)*var(--j));transform-origin:0 46%}
+.mov .arv img,.mov .halo{will-change:transform}
+.longe{--j:-.04}.meio{--j:-.012}.perto{--j:.03}.frente{--j:.02}
+.halo{left:var(--fx);top:var(--fy);width:100vmax;height:100vmax;margin:-50vmax 0 0 -50vmax;background:radial-gradient(closest-side,#fffbe8 0,rgba(252,243,208,.82) 24%,rgba(246,232,180,.4) 52%,rgba(243,217,139,0) 100%);transform:scale(.62)}
+.sombra{inset:0;background:radial-gradient(60vmax 70vmax at var(--fx) var(--fy),rgba(20,35,27,0) 12%,rgba(20,35,27,.6) 62%,rgba(20,35,27,.82) 100%)}
+.bruma{inset:0;background:radial-gradient(80vmax 60vmax at 50% 48%,rgba(244,245,234,.94) 20%,rgba(241,243,230,.7) 52%,rgba(238,241,234,.12) 100%);opacity:0}
+
+/* 1. mata */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:120px var(--m) clamp(76px,11svh,116px);color:var(--nevoa)}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(78deg,rgba(18,32,24,.9) 10%,rgba(18,32,24,.62) 38%,rgba(18,32,24,0) 60%)}
+h1{color:#F6F7EF;font-size:clamp(46px,6.5vw,104px);max-width:9.6em;line-height:.98}
+.hero p{font-size:clamp(18px,1.5vw,22px);line-height:1.45;margin:26px 0 32px;max-width:27em}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px}
+.frases{background:var(--nevoa) url(img/papel.webp);padding:90px var(--m);display:grid;gap:60px}
+.frase{font-size:clamp(38px,5.2vw,82px);max-width:13em}
+.mov #mata{height:370svh}
+.mov #mata .palco{position:sticky;top:0;height:100svh}
+.mov .hero{height:100svh;min-height:0}
+.mov .frases{position:absolute;inset:0;background:none;padding:0;pointer-events:none}
+.mov .frase{position:absolute;left:50%;top:46%;width:min(13em,calc(100vw - 2*var(--m)));text-align:center;transform:translate(-50%,-50%);opacity:0}
+.mov .hero .s{animation:sobe 1.5s var(--sai) both}.mov .hero .s2{animation-delay:.35s}.mov .hero .s3{animation-delay:.55s}
+.mov #mata .tela{animation:chega 2.8s var(--sai) both;transform-origin:var(--fx) var(--fy)}
+@keyframes sobe{from{opacity:0;transform:translateY(34px)}}
+@keyframes chega{from{transform:scale(1.14)}}
+#concept{position:absolute;left:var(--m);top:calc(100svh - 58px);z-index:14;display:flex;align-items:center;color:var(--nevoa);font-size:13px;background:rgba(20,35,27,.72);padding-left:14px;border-radius:22px}
+#concept button{width:44px;height:44px;font-size:19px}
+#concept[hidden]{display:none}
+
+/* 2. um minuto */
+#minuto{height:100svh;min-height:640px;color:var(--nevoa)}
+.borda{position:absolute;left:0;right:0;top:-1px;width:100%;height:clamp(60px,8.8vw,150px);z-index:3;pointer-events:none}
+.borda.b{top:auto;bottom:-1px;transform:scaleY(-1)}
+#minuto .tela{--fx:66%;--fy:48%}
+#minuto .sombra{background:radial-gradient(90vmax 90vmax at var(--fx) var(--fy),rgba(16,29,22,.45),rgba(16,29,22,.86) 62%)}
+.mov #minuto .arv img,.mov #minuto .halo,.mov #minuto .sombra{transition:transform 6s cubic-bezier(.4,0,.3,1),opacity 6s ease-in-out}
+#minuto .fala{position:absolute;left:var(--m);top:50%;transform:translateY(-50%);width:min(440px,36vw);transition:opacity .9s;z-index:1}
+#minuto .fala:before{content:"";position:absolute;inset:-90px -110px;z-index:-1;background:radial-gradient(closest-side,rgba(18,32,24,.6),rgba(18,32,24,0))}
+#minuto h2{color:inherit}#minuto .fala p{margin-top:24px}
+#minuto .fala small{display:block;font-size:15px;line-height:1.5;margin-top:18px}
+#minuto.claro .fala{color:var(--musgo)}
+#minuto.claro .fala:before{inset:-130px -150px;background:radial-gradient(closest-side,rgba(244,245,234,.96) 40%,rgba(244,245,234,0))}
+#minuto.respirando .fala{opacity:0;visibility:hidden;transition:opacity .9s,visibility 0s .9s}
+.sopro{--d:min(58svh,44vw);position:absolute;left:66%;top:48%;width:var(--d);height:var(--d);margin:calc(var(--d)*-.5) 0 0 calc(var(--d)*-.5);display:grid;place-items:center}
+.sopro>*{grid-area:1/1}
+.bola{width:100%;height:100%;position:relative;transform:scale(.56)}
+.bola:before{content:"";position:absolute;inset:-34%;background:radial-gradient(closest-side,rgba(253,240,190,.85) 40%,rgba(243,217,139,.3) 70%,rgba(243,217,139,0))}
+.bola img{position:relative;width:116%;height:116%;margin:-8%;max-width:none}
+.mov .bola{transition:transform 1.6s ease-in-out;will-change:transform}
+.ar{position:relative;font:italic 300 clamp(30px,3vw,46px)/1 Newsreader,serif;letter-spacing:-.02em;color:var(--musgo);opacity:0;transition:opacity .5s}
+.respirando .ar{opacity:1}
+#sopra{position:relative;color:var(--musgo);min-height:88px;min-width:150px;font:italic 400 clamp(30px,2.9vw,42px)/1 Newsreader,serif;letter-spacing:-.02em;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:9px}
+#sopra:hover{text-decoration-thickness:2px}
+.respirando #sopra{align-self:end;min-height:48px;min-width:104px;margin-bottom:-92px;background:var(--musgo);color:var(--nevoa);border-radius:26px;font:500 16px/1 'Hanken Grotesk',sans-serif;letter-spacing:0;text-decoration:none}
+.voltas{display:flex;gap:13px;align-self:end;margin-bottom:-28px;position:relative;opacity:0;transition:opacity .6s}
+.voltas i{width:11px;height:11px;border:1.5px solid var(--musgo);background:rgba(246,247,239,.55);border-radius:0 70% 0 70%;transition:background-color 1s}
+.voltas i.ok{background:var(--musgo)}.respirando .voltas{opacity:1}
+
+/* 3. folhas */
+.sec{padding:clamp(96px,12vw,176px) var(--m)}
+#folhas{min-height:100svh;display:grid;grid-template-columns:1.25fr .9fr;gap:12px clamp(40px,6vw,100px);align-content:center;padding-right:calc(var(--m) + 40px)}
+#folhas h2{grid-column:1/-1;max-width:12em}
+.chao{position:relative;height:min(56vh,490px);min-height:400px}
+.folha{position:absolute;width:clamp(200px,20vw,292px);aspect-ratio:64/30;padding:0;display:grid;place-items:center;font:400 clamp(22px,1.9vw,28px)/1 Newsreader,serif;color:var(--musgo);transform:rotate(var(--r));transition:transform .7s var(--sai)}
+.folha img{position:absolute;inset:0;width:100%;height:100%;transition:opacity .5s,transform .7s var(--sai);transform:scaleX(var(--s,1))}
+.folha span{position:relative;transform:rotate(calc(var(--r)*-.65));padding:3px 10px;border-radius:20px}
+.folha:hover{transform:rotate(calc(var(--r)*.35)) translateY(-7px)}
+.folha[aria-pressed=true] img{opacity:.2;transform:scaleX(var(--s,1)) scale(.86)}
+.folha[aria-pressed=true] span{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px}
+.folha:nth-child(1){left:0;top:4%;--r:-9deg}.folha:nth-child(2){left:38%;top:-3%;--r:7deg;--s:-1}.folha:nth-child(3){left:66%;top:25%;--r:-14deg}.folha:nth-child(4){left:12%;top:38%;--r:11deg;--s:-1}.folha:nth-child(5){left:43%;top:59%;--r:-6deg}.folha:nth-child(6){left:-1%;top:74%;--r:-4deg;--s:-1}
+.recado{align-self:center;position:relative;z-index:1}
+.bilhete{font:400 clamp(25px,2.15vw,33px)/1.34 Newsreader,serif;color:var(--musgo);min-height:6.7em}
+.bilhete b{font-weight:400;font-style:italic;background:linear-gradient(transparent 58%,var(--sol) 58%,var(--sol) 92%,transparent 92%)}
+.mov .bilhete b:last-of-type{animation:surge .7s .25s both}
+@keyframes surge{from{opacity:0}}
+.recado small{display:block;font-size:15px;line-height:1.5;margin-top:20px;max-width:27em}
+.voa{position:fixed;z-index:30;pointer-events:none;margin:0}
+
+/* 4. atendimento */
+#atendimento{padding-top:60px;padding-right:calc(var(--m) + 40px)}
+.lista{margin-top:clamp(34px,4.5vw,64px)}
+.lista a{position:relative;display:grid;grid-template-columns:1.15fr 1fr auto;gap:8px 40px;align-items:baseline;padding:25px 0;text-decoration:none;isolation:isolate}
+.lista a:before{content:"";position:absolute;inset:-4px -40px;z-index:-1;background:url(img/pincelada.webp) center/100% 100%;clip-path:inset(0 100% 0 0);transition:clip-path .9s var(--sai)}
+.lista a:hover:before,.lista a:focus-visible:before{clip-path:inset(0)}
+.lista strong{font:300 clamp(34px,3.9vw,60px)/1.05 Newsreader,serif;letter-spacing:-.025em;color:var(--musgo)}
+.lista em{font-style:normal;font-weight:500;color:var(--musgo);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+
+/* 5. primeira conversa */
+#passos{display:grid;grid-template-columns:minmax(0,.92fr) 1fr;gap:clamp(40px,7vw,120px);align-items:center;padding-top:40px;padding-right:calc(var(--m) + 40px)}
+#passos>img{width:calc(100% + var(--m));max-width:none;height:auto;margin-left:calc(var(--m)*-1)}
+.trilha{position:relative;margin:44px 0 30px;padding-left:64px}
+.risco{position:absolute;left:0;top:0;bottom:0;width:44px;margin:0!important}
+.risco svg{width:100%;height:100%;overflow:visible}
+.trilha path{fill:none;stroke:var(--argila);stroke-width:5;stroke-linecap:round;opacity:.3}.trilha path+path{opacity:1}
+.trilha li+li{margin-top:30px}
+.trilha h3{font:400 clamp(25px,2.1vw,32px)/1.2 Newsreader,serif;letter-spacing:-.015em;color:var(--musgo);margin-bottom:4px}
+
+/* 6. espaço */
+#espaco{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(100px,10vw,150px) calc(var(--m) + 40px) 40px var(--m);isolation:isolate;overflow:hidden;background:linear-gradient(90deg,#dccfc6,#e6ddd5 50%,#eee8e1)}
+#espaco .foto{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:min(100%,128svh);height:auto;z-index:-1;-webkit-mask:linear-gradient(transparent,#000 22%),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 22%) intersect,linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+@media(min-width:700px){#espaco{min-height:max(100svh,820px)}}
+.tratos{display:grid;grid-template-columns:repeat(3,minmax(0,19em));justify-content:space-between;gap:20px 50px;margin-top:34px}
+.tratos li{max-width:19em;color:#2f4439}.tratos b{display:block;font:400 27px/1.25 Newsreader,serif;color:var(--musgo);margin-bottom:6px}
+#espaco small{align-self:flex-start;font-size:13px;color:var(--musgo);background:var(--nevoa);padding:2px 10px;border-radius:20px}
+
+/* 7. dúvidas */
+#duvidas{display:grid;grid-template-columns:.8fr 1fr;gap:40px clamp(40px,8vw,140px);padding-right:calc(var(--m) + 40px)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 0;min-height:64px;cursor:pointer;list-style:none;font:400 clamp(24px,2vw,31px)/1.2 Newsreader,serif;letter-spacing:-.01em;color:var(--musgo)}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:17px;height:17px;background:var(--folha);border-radius:0 75% 0 75%;transition:transform .6s var(--sai),background-color .4s}
+summary:hover i{transform:rotate(45deg)}[open] summary i{transform:rotate(135deg) scale(1.25);background:var(--argila)}
+details p{padding:0 50px 24px 0;max-width:36em}
+.mov [open] p{animation:surge .6s both}
+
+/* 8. começar */
+#comecar{min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(110px,17svh,190px) var(--m) 60px;--fx:50%;--fy:40%}
+#comecar h2{font-size:clamp(50px,7.4vw,116px);max-width:9.4em;line-height:.97}
+#comecar p{margin:24px 0 30px;color:var(--musgo);font-size:20px;max-width:26em}
+#comecar .ceu{top:auto;bottom:-12svh;transform:translateX(-50%)}
+#comecar .e{transform:translateX(-34%) scale(1.2)}#comecar .d{transform:translateX(34%) scale(1.2)}
+footer{background:var(--musgo);color:#dfe7da;padding:56px var(--m) 46px;display:grid;grid-template-columns:1.5fr 1fr;gap:34px 60px;align-items:end;position:relative;z-index:16}
+.ajuda{font:400 clamp(23px,2vw,30px)/1.36 Newsreader,serif;max-width:27em;color:#F6F7EF}
+.ajuda a{color:var(--sol);white-space:nowrap;text-underline-offset:5px;text-decoration-thickness:1px;padding:8px 0}
+footer div{font-size:15px}footer .logo{color:var(--nevoa);margin-bottom:8px}
+footer :focus-visible,.hero :focus-visible,.cab :focus-visible{outline-color:var(--nevoa)}
+.fixo{position:fixed;right:26px;bottom:24px;z-index:15;min-height:50px;padding:12px 22px;font-size:16px;transition:opacity .4s,transform .5s var(--sai),visibility .4s}
+.fixo.some{opacity:0;visibility:hidden;transform:translateY(14px)}
+html:not(.js) .fixo{display:none}
+
+/* tablet e celular */
+@media(min-width:1100px){.menu{display:none}}
+@media(max-width:1099px){
+.cap{display:none}#espaco{padding-right:var(--m)}
+#folhas,#atendimento,#passos,#duvidas{padding-right:var(--m)}.tratos{margin-right:0}
+.abre{display:grid;place-items:center;width:48px;height:48px;margin-right:-10px;padding:0}
+.abre i,.abre i:before{content:"";display:block;width:26px;height:2px;background:currentColor;border-radius:2px;transition:transform .4s var(--sai)}.abre i:before{transform:translateY(9px)}
+.cab.on{position:fixed}.cab.on .abre i{transform:rotate(45deg)}.cab.on .abre i:before{transform:rotate(-90deg)}
+html:not(.js) .abre{display:none}
+.menu{position:fixed;inset:0;z-index:19;background:var(--musgo);color:var(--nevoa);padding:100px var(--m) 30px;display:flex;flex-direction:column;overflow:auto;clip-path:circle(0 at calc(100% - 44px) 46px);visibility:hidden;transition:clip-path .7s var(--sai),visibility 0s .7s}
+.menu.on{clip-path:circle(150% at calc(100% - 44px) 46px);visibility:visible;transition:clip-path .9s var(--sai)}
+.menu a:not(.btn){font:italic 300 34px/1.2 Newsreader,serif;letter-spacing:-.02em;text-decoration:none;padding:9px 0}.menu .btn{margin-top:26px;align-self:flex-start}
+}
+@media(max-width:1099px) and (min-width:700px){
+#folhas{grid-template-columns:1fr}.chao{height:430px;margin-top:40px}.bilhete{min-height:4.2em}
+.lista a{grid-template-columns:1fr auto}.lista span:not(.sr){grid-row:2}
+.tratos{grid-template-columns:repeat(3,1fr);gap:30px}
+}
+@media(max-width:699px){
+:root{--fx:56%;--fy:31%}
+body{font-size:17px}
+h2{font-size:44px}
+.cab{padding-top:14px}
+.logo{font-size:27px}
+.tela{--t:118svh}
+.hero{padding-bottom:74px}
+.hero:before{background:linear-gradient(0deg,rgba(18,32,24,.94) 22%,rgba(18,32,24,.72) 46%,rgba(18,32,24,0) 68%)}
+h1{font-size:clamp(43px,12.6vw,54px)}.hero p{margin:18px 0 22px}
+.acoes{width:100%}.hero .btn,#comecar .btn,.recado .btn{width:100%}
+.mov #mata{height:350svh}.frase{font-size:clamp(38px,11.2vw,50px)}
+.bruma{background:radial-gradient(130vmin 78vmin at 50% 46%,rgba(244,245,234,.95) 30%,rgba(241,243,230,.72) 62%,rgba(238,241,234,.1) 100%)}
+#minuto .tela{--fx:50%;--fy:35%}
+.sopro{--d:min(82vw,46svh);left:50%;top:35%}
+.mov .sopro{transition:transform 1.4s var(--sai)}#minuto.respirando .sopro{transform:translateY(9svh)}
+#minuto .fala{top:auto;bottom:66px;transform:none;width:auto;right:var(--m)}#minuto .fala p{margin-top:12px}#minuto .fala small{margin-top:10px}
+#minuto .fala:before,#minuto.claro .fala:before{inset:-70px -60px -90px;background:linear-gradient(0deg,rgba(18,32,24,.8) 70%,rgba(18,32,24,0))}
+#minuto.claro .fala:before{background:linear-gradient(0deg,rgba(244,245,234,.95) 72%,rgba(244,245,234,0))}
+#sopra{font-size:32px}.ar{font-size:34px}
+.sec{padding-block:84px}
+#folhas{display:block;padding-top:70px}
+.chao{height:332px;min-height:0;margin:24px 0 26px}
+.folha{width:47vw;max-width:210px;font-size:23px}
+.folha:nth-child(1){left:-3%;top:0}.folha:nth-child(2){left:50%;top:5%}.folha:nth-child(3){left:49%;top:36%;--r:-9deg}.folha:nth-child(4){left:-1%;top:34%}.folha:nth-child(5){left:52%;top:68%}.folha:nth-child(6){left:-2%;top:69%}
+.bilhete{font-size:26px;min-height:5.6em;margin-bottom:18px}
+#atendimento{padding-top:30px}
+.lista a{display:block;padding:17px 0}.lista strong{display:block;font-size:35px;margin-bottom:5px}.lista em{display:none}
+#passos{display:block;padding-top:10px}
+#passos>img{width:calc(100% + 2*var(--m));height:auto;margin-bottom:20px}
+.trilha{padding-left:46px;margin:32px 0 24px}.risco{width:30px}.trilha li+li{margin-top:24px}
+#espaco{padding-block:80px 24px;min-height:0}
+#espaco .foto{left:0;transform:none;width:100%;height:330px;object-fit:cover;object-position:50% 70%}
+#espaco{padding-right:var(--m)}#espaco .foto{-webkit-mask:none;mask:none}.tratos{grid-template-columns:1fr;gap:20px}#espaco small{margin-top:290px}
+#duvidas{display:block}#duvidas h2{margin-bottom:22px}details p{padding-right:10px}
+#comecar{padding-top:110px;min-height:92svh}#comecar h2{font-size:52px}#comecar .ceu{bottom:0}
+footer{grid-template-columns:1fr;padding-bottom:40px}
+.fixo{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+}
+@media(max-height:700px) and (min-width:700px){h1{font-size:clamp(44px,11svh,78px)}}
+@media(max-height:700px) and (max-width:699px){h1{font-size:40px}.sopro{--d:40svh;top:30%}#minuto .tela{--fy:30%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="pula" href="#conteudo">Ir para o conteúdo</a>
+<header class="cab" id="inicio">
+  <a class="logo" href="#inicio" aria-label="Clareira Psicologia, início"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="#8FAE8A"><ellipse cx="24" cy="8" rx="8" ry="5.5"/><ellipse cx="39" cy="17" rx="5.5" ry="8"/><ellipse cx="38" cy="34" rx="7" ry="6.5"/><ellipse cx="22" cy="40.5" rx="8" ry="5"/><ellipse cx="8.5" cy="30" rx="5.5" ry="8"/><ellipse cx="10.5" cy="14" rx="5.5" ry="6"/></g><circle cx="24" cy="24" r="7" fill="#F3D98B"/></svg>Clareira</a>
+  <button class="abre" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i></button>
+</header>
+<nav class="menu" id="menu" aria-label="Menu" inert>
+  <a href="#minuto">Um minuto aqui</a><a href="#folhas">O que te trouxe</a><a href="#atendimento">Atendimento</a><a href="#passos">Primeira conversa</a><a href="#espaco">O espaço</a><a href="#duvidas">Dúvidas</a>
+  <a class="btn luz" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Clareira%20Psicologia%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="menu">Mandar mensagem<span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+</nav>
+<nav class="cap claro" aria-label="Capítulos da página">
+  <a href="#mata"><span>A mata</span><i></i></a><a href="#minuto"><span>Um minuto</span><i></i></a><a href="#folhas"><span>O que te trouxe</span><i></i></a><a href="#atendimento"><span>Atendimento</span><i></i></a><a href="#passos"><span>Primeira conversa</span><i></i></a><a href="#espaco"><span>O espaço</span><i></i></a><a href="#duvidas"><span>Dúvidas</span><i></i></a><a href="#comecar"><span>A clareira</span><i></i></a>
+</nav>
+
+<main id="conteudo">
+<section id="mata" aria-label="Início">
+  <div class="palco">
+    <div class="tela" aria-hidden="true">
+      <img class="ceu" src="img/clareira.webp" alt="" width="1800" height="1200">
+      <div class="arv longe"><img class="e" src="img/mata-longe-e.webp" alt="" width="760" height="760"><img class="d" src="img/mata-longe-d.webp" alt="" width="760" height="760"></div>
+      <div class="arv meio"><img class="e" src="img/mata-meio-e.webp" alt="" width="900" height="900"><img class="d" src="img/mata-meio-d.webp" alt="" width="900" height="900"></div>
+      <div class="halo"></div>
+      <div class="arv perto"><img class="e" src="img/mata-perto-e.webp" alt="" width="1100" height="1100" fetchpriority="high"><img class="d" src="img/mata-perto-d.webp" alt="" width="1100" height="1100" fetchpriority="high"></div>
+      <div class="arv frente"><img class="e" src="img/mata-frente-e.webp" alt="" width="850" height="850"><img class="d" src="img/mata-frente-d.webp" alt="" width="850" height="850"></div>
+      <div class="sombra"></div><div class="bruma"></div>
+    </div>
+    <div class="hero">
+      <h1 class="s">Você não precisa chegar sabendo o que dizer.</h1>
+      <p class="s s2">Terapia para adultos, presencial ou online. Para começar, uma mensagem curta basta.</p>
+      <div class="acoes s s3"><a class="btn luz" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Clareira%20Psicologia%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="hero">Mandar a primeira mensagem<span class="sr"> (abre o WhatsApp em nova aba)</span></a><a class="liga" href="#minuto">Respirar um minuto antes</a></div>
+    </div>
+    <div class="frases">
+      <p class="frase">Faz meses que você pensa em procurar terapia.</p>
+      <p class="frase">Aí a semana engole tudo, e fica para a próxima segunda.</p>
+      <p class="frase">Hoje pode ser só um passo.</p>
+    </div>
+  </div>
+</section>
+
+<section id="minuto" class="palco" aria-labelledby="t-min">
+  <div class="tela" aria-hidden="true">
+    <img class="ceu" src="img/clareira.webp" alt="" width="1800" height="1200" loading="lazy">
+    <div class="arv meio"><img class="e" src="img/mata-meio-e.webp" alt="" width="900" height="900" loading="lazy"><img class="d" src="img/mata-meio-d.webp" alt="" width="900" height="900" loading="lazy"></div>
+    <div class="halo"></div>
+    <div class="arv perto"><img class="e" src="img/mata-perto-e.webp" alt="" width="1100" height="1100" loading="lazy"><img class="d" src="img/mata-perto-d.webp" alt="" width="1100" height="1100" loading="lazy"></div>
+    <div class="arv frente"><img class="e" src="img/mata-frente-e.webp" alt="" width="850" height="850" loading="lazy"><img class="d" src="img/mata-frente-d.webp" alt="" width="850" height="850" loading="lazy"></div>
+    <div class="sombra"></div>
+  </div>
+  <img class="borda" src="img/borda.webp" alt="" width="1800" height="160" loading="lazy">
+  <div class="fala">
+    <h2 id="t-min">Um minuto aqui</h2>
+    <p id="min-txt">Puxe o ar enquanto a luz cresce. Solte enquanto ela encolhe. A cada volta, a mata abre um pouco.</p>
+    <small id="min-nota">Se incomodar, pare e respire do seu jeito.</small>
+  </div>
+  <div class="sopro">
+    <div class="bola" aria-hidden="true"><img src="img/sol.webp" alt="" width="700" height="700" loading="lazy"></div>
+    <span class="ar" aria-hidden="true"></span>
+    <div class="voltas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <button id="sopra" type="button" aria-describedby="min-txt">Começar</button>
+  </div>
+  <p class="sr" id="voz" aria-live="polite"></p>
+  <img class="borda b" src="img/borda.webp" alt="" width="1800" height="160" loading="lazy">
+</section>
+
+<section id="folhas" class="sec" aria-labelledby="t-fol">
+  <h2 id="t-fol">O que te trouxe até aqui?</h2>
+  <div class="chao" role="group" aria-label="Recolha as palavras que fazem sentido">
+    <button class="folha" type="button" aria-pressed="false" data-p="ansiedade"><img src="img/folha-1.webp" alt="" width="640" height="300"><span>ansiedade</span></button>
+    <button class="folha" type="button" aria-pressed="false" data-p="luto"><img src="img/folha-3.webp" alt="" width="640" height="300"><span>luto</span></button>
+    <button class="folha" type="button" aria-pressed="false" data-p="cansaço"><img src="img/folha-2.webp" alt="" width="640" height="300"><span>cansaço</span></button>
+    <button class="folha" type="button" aria-pressed="false" data-p="uma relação"><img src="img/folha-2.webp" alt="" width="640" height="300"><span>relação</span></button>
+    <button class="folha" type="button" aria-pressed="false" data-p="trabalho"><img src="img/folha-1.webp" alt="" width="640" height="300"><span>trabalho</span></button>
+    <button class="folha" type="button" aria-pressed="false" data-p=""><img src="img/folha-3.webp" alt="" width="640" height="300"><span>não sei dizer</span></button>
+  </div>
+  <div class="recado">
+    <p class="bilhete" id="bilhete" aria-live="polite">Oi. Quero começar terapia. Podemos conversar?</p>
+    <a class="btn" id="envia" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Clareira%20Psicologia%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20No%20meu%20site%2C%20o%20pedido%20do%20cliente%20chegaria%20assim%3A%20%E2%80%9COi.%20Quero%20come%C3%A7ar%20terapia.%20Podemos%20conversar%3F%E2%80%9D" target="_blank" rel="noopener" data-nex-label="folhas">Levar para o WhatsApp<span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+    <small>Recolha as folhas que quiser, ou nenhuma. Esta página não guarda o que você escolhe: as palavras só vão para o WhatsApp quando você toca no botão.</small>
+  </div>
+</section>
+
+<section id="atendimento" class="sec" aria-labelledby="t-ate">
+  <h2 id="t-ate">Um lugar para conversar</h2>
+  <ul class="lista">
+    <li><a href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Clareira%20Psicologia%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="servico-individual"><strong>Terapia individual</strong> <span>Um encontro por semana, de cerca de 50 minutos, só seu.</span> <em>Perguntar</em><span class="sr"> (abre o WhatsApp em nova aba)</span></a></li>
+    <li><a href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Clareira%20Psicologia%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="servico-casal"><strong>Terapia de casal</strong> <span>Para quando a conversa em casa sempre termina no mesmo ponto.</span> <em>Perguntar</em><span class="sr"> (abre o WhatsApp em nova aba)</span></a></li>
+    <li><a href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Clareira%20Psicologia%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="servico-luto"><strong>Apoio no luto</strong> <span>Sem prazo para ficar bem e sem frase pronta.</span> <em>Perguntar</em><span class="sr"> (abre o WhatsApp em nova aba)</span></a></li>
+    <li><a href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Clareira%20Psicologia%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="servico-online"><strong>Atendimento online</strong> <span>Por vídeo, de onde você tiver porta fechada e fone de ouvido.</span> <em>Perguntar</em><span class="sr"> (abre o WhatsApp em nova aba)</span></a></li>
+  </ul>
+</section>
+
+<section id="passos" class="sec" aria-labelledby="t-pas">
+  <img src="img/trilha.webp" alt="Pintura de uma trilha de terra entre árvores altas, com luz amarela ao fundo" width="900" height="1198" loading="lazy">
+  <div>
+    <h2 id="t-pas">Do oi à primeira conversa</h2>
+    <ol class="trilha">
+      <li><h3>Você manda um oi</h3><p>Pode ser só isso. Ninguém vai pedir a história inteira.</p></li>
+      <li><h3>A gente responde por escrito</h3><p>Valor, horários e formato, antes de marcar qualquer coisa.</p></li>
+      <li><h3>Vocês se conhecem</h3><p>Você fala do que quiser. Ficar em silêncio também pode.</p></li>
+      <li><h3>Você decide se volta</h3><p>Pense com calma. Se não for para você, tudo bem dizer.</p></li>
+      <li class="risco" role="presentation" aria-hidden="true"></li>
+    </ol>
+    <a class="btn" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Clareira%20Psicologia%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="passos">Mandar um oi<span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+  </div>
+</section>
+
+<section id="espaco" aria-labelledby="t-esp">
+  <img class="foto" src="img/sofa-verde.webp" alt="Sofá verde de veludo em uma sala clara, com piso de madeira" width="1600" height="1066" loading="lazy">
+  <img class="borda" src="img/borda.webp" alt="" width="1800" height="160" loading="lazy">
+  <div>
+    <h2 id="t-esp">Aqui dentro vale assim</h2>
+    <ul class="tratos">
+      <li><b>O que você conta fica aqui</b>O sigilo segue o Código de Ética da Psicologia. Os limites dele são explicados na primeira conversa.</li>
+      <li><b>Dá para perguntar tudo</b>Sobre a abordagem, o registro no CRP e por que aquela pergunta foi feita.</li>
+      <li><b>O ritmo é seu</b>Há assuntos que levam meses para chegar. Eles podem esperar.</li>
+    </ul>
+  </div>
+  <small>Imagem ilustrativa</small>
+</section>
+
+<section id="duvidas" class="sec" aria-labelledby="t-duv">
+  <h2 id="t-duv">Antes de mandar mensagem</h2>
+  <div>
+    <details name="d"><summary>Meu caso é sério o bastante?<i aria-hidden="true"></i></summary><p>Não existe tamanho mínimo. Se isso ocupa a sua cabeça há meses, já é assunto para uma conversa.</p></details>
+    <details name="d"><summary>E se eu travar na hora?<i aria-hidden="true"></i></summary><p>Tudo bem. Quem conduz a conversa ajuda a começar, e você pode dizer só “não sei o que falar”.</p></details>
+    <details name="d"><summary>Quanto custa?<i aria-hidden="true"></i></summary><p>O valor da sessão vai por escrito na primeira resposta, junto com as formas de pagamento. Você decide depois de saber.</p></details>
+    <details name="d"><summary>Online ou presencial?<i aria-hidden="true"></i></summary><p>Depende da sua rotina e do que você precisa. Dá para conversar sobre isso no primeiro contato e mudar no caminho, se fizer sentido.</p></details>
+  </div>
+</section>
+
+<section id="comecar" class="palco" aria-labelledby="t-com">
+  <div class="tela" aria-hidden="true">
+    <img class="ceu" src="img/clareira.webp" alt="" width="1800" height="1200" loading="lazy">
+    <div class="halo"></div>
+    <div class="arv perto"><img class="e" src="img/mata-perto-e.webp" alt="" width="1100" height="1100" loading="lazy"><img class="d" src="img/mata-perto-d.webp" alt="" width="1100" height="1100" loading="lazy"></div>
+  </div>
+  <img class="borda" src="img/borda.webp" alt="" width="1800" height="160" loading="lazy">
+  <h2 id="t-com">A clareira começa com um oi.</h2>
+  <p>Escreva do jeito que sair. A gente continua daí.</p>
+  <a class="btn" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Clareira%20Psicologia%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="final">Mandar a primeira mensagem<span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+</section>
+</main>
+<footer>
+  <p class="ajuda">Se estiver difícil agora, ligue para o CVV no <a class="sos" href="tel:188">188</a>. É gratuito e atende 24 horas. Em emergência, com risco à vida, ligue para o SAMU no <a class="sos" href="tel:192">192</a>.</p>
+  <div><a class="logo" href="#inicio" aria-label="Clareira Psicologia, voltar ao início"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="#8FAE8A"><ellipse cx="24" cy="8" rx="8" ry="5.5"/><ellipse cx="39" cy="17" rx="5.5" ry="8"/><ellipse cx="38" cy="34" rx="7" ry="6.5"/><ellipse cx="22" cy="40.5" rx="8" ry="5"/><ellipse cx="8.5" cy="30" rx="5.5" ry="8"/><ellipse cx="10.5" cy="14" rx="5.5" ry="6"/></g><circle cx="24" cy="24" r="7" fill="#F3D98B"/></svg>Clareira</a><p>Projeto conceitual criado pela Nex. Clareira Psicologia é uma marca fictícia.</p></div>
+</footer>
+<aside id="concept" aria-label="Sobre este site">Projeto conceitual · feito pela Nex<button type="button" aria-label="Fechar aviso">×</button></aside>
+<a class="btn fixo some" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Clareira%20Psicologia%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="fixo">Mandar mensagem<span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+
+<script>
+(function(){
+var d=document,R=d.documentElement,mov=R.classList.contains('mov'),$=function(s,c){return(c||d).querySelector(s)},$$=function(s,c){return[].slice.call((c||d).querySelectorAll(s))};
+function cl(v,a,b){return v<a?a:v>b?b:v}function faixa(p,a,b){return cl((p-a)/(b-a),0,1)}function suave(t){return t*t*(3-2*t)}
+
+/* abre a mata: quanto mais perto a camada, mais ela se afasta */
+var K={longe:[.1,.1],meio:[.3,.3],perto:[.56,.55],frente:[.8,.9]};
+function camadas(sec){return $$('.arv img',sec).map(function(el){var n=el.parentNode.className.split(' ')[1];return{el:el,s:el.className==='e'?-1:1,x:K[n][0],z:K[n][1]}})}
+function abrir(cs,o,mx){cs.forEach(function(c){c.el.style.transform='translate3d('+((c.s*c.x*o*100)+(mx||0)*c.x*1.6).toFixed(3)+'%,0,0) scale('+(1+c.z*o).toFixed(4)+')'})}
+
+/* 1. travessia guiada pela rolagem */
+var mata=$('#mata'),A=camadas(mata),hero=$('.hero'),halo=$('.halo',mata),sombra=$('.sombra',mata),bruma=$('.bruma',mata),fr=$$('.frase'),cap=$('.cap'),T=[[.2,.29,.4,.48],[.48,.57,.67,.75],[.76,.86,2,3]],mx=0,ax=0,raf=0,ult=-1;
+var caps=$$('.cap a'),secs=caps.map(function(a){return $(a.hash)}),atual=-1;
+function quadro(){
+  raf=0;var vh=innerHeight,y=scrollY,alt=mata.offsetHeight;
+  if(mov){
+    var p=cl(y/(alt-vh),0,1);ax+=(mx-ax)*.07;
+    if(y<alt&&(p!==ult||Math.abs(mx-ax)>.004)){
+      ult=p;var o=suave(p)*.98+faixa(p,0,.25)*.02,h=1-faixa(p,.05,.17);
+      abrir(A,o,ax);halo.style.transform='scale('+(.62+o*1.5)+')';
+      sombra.style.opacity=1-faixa(p,.06,.3);bruma.style.opacity=faixa(p,.12,.27)*(1-.7*faixa(p,.78,1));
+      hero.style.opacity=h;hero.style.transform='translate3d(0,'+(-70*(1-h))+'px,0)';hero.style.visibility=h?'':'hidden';
+      fr.forEach(function(f,i){var t=T[i],e=suave(faixa(p,t[0],t[1])),s=suave(faixa(p,t[2],t[3]));f.style.opacity=e*(1-s);f.style.transform='translate(-50%,-50%) translate3d(0,'+(26*(1-e)-26*s)+'px,0) scale('+(.96+.04*e+.05*s)+')'});
+      if(Math.abs(mx-ax)>.004)pede();
+    }
+  }
+  var k=0;secs.forEach(function(s,i){if(s.getBoundingClientRect().top<vh*.5)k=i});
+  if(k!==atual){caps.forEach(function(a,i){i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});atual=k}
+  cap.classList.toggle('claro',(k===0&&(!mov||y<vh*.75))||(k===1&&!clara));
+  trilha(vh);
+}
+function pede(){if(!raf)raf=requestAnimationFrame(quadro)}
+addEventListener('scroll',pede,{passive:true});addEventListener('resize',function(){ult=-1;desenha();pede()});
+if(mov&&matchMedia('(hover:hover)').matches)mata.addEventListener('pointermove',function(e){mx=(.5-e.clientX/innerWidth)*2;pede()},{passive:true});
+
+/* 2. respiração: 4 s para puxar, 6 s para soltar, seis voltas = um minuto */
+var min=$('#minuto'),B=camadas(min),hm=$('.halo',min),sm=$('.sombra',min),bola=$('.bola'),ar=$('.ar'),bt=$('#sopra'),voz=$('#voz'),vt=$$('.voltas i'),vivo=false,clara=false,n=0,tm=0,contou=false;
+function abreMin(){var o=n/6;abrir(B,.04+o*.8);hm.style.transform='scale('+(.5+o*1.3)+')';sm.style.opacity=1-o;vt.forEach(function(v,i){v.classList.toggle('ok',i<n)})}
+function fase(txt,s,seg,fim){ar.textContent=txt;voz.textContent=txt;if(mov){bola.style.transition='transform '+seg+'s cubic-bezier(.45,.05,.45,.95)';bola.style.transform='scale('+s+')'}tm=setTimeout(fim,seg*1000)}
+function volta(){fase('Puxe o ar',1,4,function(){n++;abreMin();fase('Solte',.56,6,function(){n<6?volta():parar(true)})})}
+function parar(fim){
+  clearTimeout(tm);vivo=false;min.classList.remove('respirando');clara=n>=3;min.classList.toggle('claro',clara);bt.textContent=n>=6?'De novo':n?'Continuar':'Começar';
+  bola.style.transition='';bola.style.transform='';
+  if(fim){$('#t-min').textContent='Passou um minuto';$('#min-txt').textContent='Você pode ficar mais um, ou seguir quando quiser.';$('#min-nota').innerHTML='<a class="liga" href="#folhas">Seguir para a próxima parte</a>'}
+  voz.textContent=fim?'Passou um minuto.':'Respiração parada.';pede();
+}
+bt.addEventListener('click',function(){
+  if(vivo)return parar();
+  if(n>=6){n=0;abreMin()}
+  vivo=true;min.classList.add('respirando');bt.textContent='Parar';volta();
+  if(!contou){contou=true;window.NexMetrics&&NexMetrics.track('simulador_uso',{etapa:'respiracao'})}
+});
+d.addEventListener('visibilitychange',function(){if(d.hidden&&vivo)parar()});
+abreMin();
+
+/* palcos fora da tela não ocupam a placa de vídeo, e a respiração para sozinha */
+if('IntersectionObserver'in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){$('.tela',e.target).style.visibility=e.isIntersecting?'':'hidden'})},{rootMargin:'30% 0px'});$$('#mata,#minuto,#comecar').forEach(function(s){io.observe(s)});
+  new IntersectionObserver(function(es){if(!es[0].isIntersecting&&vivo)parar()}).observe(min);
+}
+
+/* 3. folhas: as palavras ficam só na memória da página e nunca vão para as métricas */
+var fs=$$('.folha'),bi=$('#bilhete'),env=$('#envia'),usou=false,esc=[];
+function junta(l){return l.length<2?l[0]||'':l.slice(0,-1).join(', ')+' e '+l[l.length-1]}
+function escreve(){
+  var ps=esc.map(function(f){return f.dataset.p}).filter(Boolean),ns=esc.some(function(f){return!f.dataset.p}),m;
+  if(!esc.length)m='Oi. Quero começar terapia. Podemos conversar?';
+  else if(!ps.length)m='Oi. Quero começar terapia e <b>ainda não sei dizer</b> o que me trouxe até aqui. Podemos conversar?';
+  else m='Oi. Quero começar terapia. O que me trouxe até aqui: '+junta(ps.map(function(p){return'<b>'+p+'</b>'}))+'.'+(ns?' E tem uma parte que <b>ainda não sei dizer</b>.':'')+' Podemos conversar?';
+  bi.innerHTML=m;
+  env.href='https://wa.me/5561984505016?text='+encodeURIComponent('Olá, Nex! Vi o site conceito Clareira Psicologia e quero um site assim para o meu negócio. No meu site, o pedido do cliente chegaria assim: “'+bi.textContent+'”');
+}
+fs.forEach(function(f){f.addEventListener('click',function(){
+  var on=f.getAttribute('aria-pressed')!=='true',im=$('img',f),a=im.getBoundingClientRect();
+  f.setAttribute('aria-pressed',on);on?esc.push(f):esc.splice(esc.indexOf(f),1);escreve();
+  if(on&&mov&&im.animate){
+    var c=im.cloneNode(),b=bi.getBoundingClientRect(),w=f.offsetWidth,h=f.offsetHeight,x=a.left+a.width/2-w/2,y=a.top+a.height/2-h/2,dx=b.left+b.width*.35-w/2-x,dy=b.top+b.height*.4-h/2-y;
+    c.className='voa';c.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px';d.body.appendChild(c);
+    c.animate([{transform:'none',opacity:1},{transform:'translate('+dx*.5+'px,'+(dy*.5-70)+'px) rotate(38deg) scale(.8)',opacity:1,offset:.55},{transform:'translate('+dx+'px,'+dy+'px) rotate(8deg) scale(.4)',opacity:0}],{duration:900,easing:'cubic-bezier(.4,.1,.3,1)',fill:'forwards'}).onfinish=function(){c.remove()};
+  }
+  if(!usou){usou=true;window.NexMetrics&&NexMetrics.track('simulador_uso',{etapa:'folhas'})}
+})});
+
+/* 5. trilha desenhada pela rolagem */
+var ol=$('.trilha'),ri=$('.risco'),tp;
+function desenha(){
+  var h=ol.offsetHeight,w=ri.offsetWidth,q='M'+w*.5+' 8',N=4,s=(h-16)/N;
+  for(var i=0;i<N;i++){var y=8+i*s,c=i%2?w*-.1:w*1.1;q+=' C'+c+' '+(y+s*.35)+' '+c+' '+(y+s*.65)+' '+w*.5+' '+(y+s)}
+  ri.innerHTML='<svg><path d="'+q+'"/><path d="'+q+'" pathLength="1" stroke-dasharray="1 1.1"/></svg>';tp=$('path+path',ri);
+}
+function trilha(vh){if(!tp)return;var r=ol.getBoundingClientRect();if(r.top<vh*1.1&&r.bottom>-50)tp.style.strokeDashoffset=mov?1-faixa(vh*.78-r.top,0,r.height):0}
+desenha();d.fonts&&d.fonts.ready.then(function(){desenha();pede()});
+
+/* botão fixo some quando já existe um botão de ação na tela */
+var fx=$('.fixo'),vis=new Set();
+if('IntersectionObserver'in window){var ib=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});ve()});$$('main .btn:not(.luz),.lista,footer,.sopro').forEach(function(b){ib.observe(b)})}
+/* no celular ele só volta quando a pessoa rola para cima, para não cobrir o que ela está lendo */
+var py=scrollY,sobe=true,cel=matchMedia('(max-width:699px)');
+function ve(){var y=scrollY;if(Math.abs(y-py)>8){sobe=y<py;py=y}fx.classList.toggle('some',vis.size>0||y<innerHeight*.45||(cel.matches&&!sobe))}addEventListener('scroll',ve,{passive:true});
+
+/* menu, selo e ligações de ajuda */
+var cab=$('.cab'),ab=$('.abre'),me=$('#menu'),mq=matchMedia('(min-width:1100px)');
+function menu(on){cab.classList.toggle('on',on);me.classList.toggle('on',on);me.inert=!on;[$('#conteudo'),$('footer'),fx,$('#concept')].forEach(function(e){e.inert=on});ab.setAttribute('aria-expanded',on);ab.setAttribute('aria-label',on?'Fechar menu':'Abrir menu');d.body.style.overflow=on?'hidden':''}
+ab.addEventListener('click',function(){menu(!me.classList.contains('on'))});
+me.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&me.classList.contains('on')){menu(false);ab.focus()}});
+mq.addEventListener&&mq.addEventListener('change',function(){menu(false)});
+$('#concept button').addEventListener('click',function(){$('#concept').hidden=true});
+/* quem liga para o 188 ou o 192 não é medido */
+addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.sos'))e.stopImmediatePropagation()},true);
+quadro();
+})();
+</script>
+<script>window.NEX_METRICS={site:'clareira-psicologia',gtm:'',ga4:'',metaPixel:'',links:[]};</script><script src="nex-metrics.js" data-nex-metrics defer></script>
+</body>
+</html>
